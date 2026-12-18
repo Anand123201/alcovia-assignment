@@ -5,7 +5,7 @@ Privacy-enforcing HTTP tool service for the Alcovia AI assistant. Exposes the ei
 ## Tech Stack & Structure
 
 - **Stack:** Python 3.11+, FastAPI, Pydantic v2, Uvicorn, `zoneinfo` (`tzdata`), Pytest, HTTPX.
-- **Structure:** `app/` (`main.py`, `models.py`, `store.py`, `auth.py`, `tools.py`, `tool_registry.py`), `data/` (untouched JSON datasets), `tests/`, `pyproject.toml`, `.gitignore`.
+- **Structure:** `app/` (`main.py`, `models.py`, `store.py`, `auth.py`, `tools.py`, `tool_registry.py`), `data/` (untouched JSON datasets), `tests/`, `pyproject.toml`, `.gitignore`, `FUNCTIONAL_TEST_REPORT.md`.
 
 ## Installation, Startup & Tests
 

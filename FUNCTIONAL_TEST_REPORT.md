@@ -1,6 +1,6 @@
 # Functional Test Report — Alcovia Assistant Tool Service
 
-**Project Root Audited:** `C:\Users\HP\Desktop\alcovia-tools`  
+**Project Root Audited:** `.`
 **Audit Date (Real Time):** 2026-12-18 (Application Clock `meta.now`: `2026-12-21T10:00:00+05:30`, `Asia/Kolkata`)  
 **Verdict:** Ready for submission (all 63 automated tests, Ruff lint, live Uvicorn HTTP checks, and data-integrity hash checks passed; 0 code defects found requiring edits).
 
@@ -99,7 +99,8 @@
 
 ## 8. Automated Test Execution Summary
 
-- **`python -m pytest -v`** (executed in `C:\Users\HP\Desktop\alcovia-tools`): **63 passed in 3.31s** (0 failed, 0 skipped).
+- **`python -m pip install -e ".[dev]"`** (executed in `.`): **Succeeded** (editable install with runtime + `dev` dependencies `pytest`, `httpx`, `jsonschema`).
+- **`python -m pytest -v`** (executed in `.`): **63 passed** (0 failed, 0 skipped).
 - **`python -m ruff check app tests`**: **All checks passed!**
 - **Live Uvicorn HTTP audit (`live_audit.py` against `127.0.0.1:8768`)**: Verified `/health`, `/tools`, all 8 `sample_calls.json` requests, 9 FAQ topic queries, `S068` winter break rules, action logging, and `/reset`.
 - **Source Data Integrity Check**: All 9 files in `data/*.json` matched original archive SHA-256 hashes; `actions_log.jsonl` restored to `0` bytes after reset.
